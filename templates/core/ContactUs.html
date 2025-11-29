@@ -1,0 +1,43 @@
+{% extends 'core/base.html' %}
+{% load static %}
+{% block title %}
+    contact
+{% endblock %}
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'core/css/Contact_us.css' %}">
+{% endblock %}
+{% block content %}
+    <section class="contact-container">
+        <h1>Contact Us</h1>
+
+        <p class="contact-description">
+            We'd love to hear from you! Fill out the form below...
+        </p>
+
+        <form class="contact-form">
+
+            <label>Full Name</label>
+            <div class="input-group">
+                <i class="fas fa-user"></i>
+                <input type="text" placeholder="Enter your full name">
+            </div>
+
+            <label>Email Address</label>
+            <div class="input-group">
+                <i class="fas fa-envelope"></i>
+                <input type="email" placeholder="Enter your email">
+            </div>
+
+            <label>Message</label>
+            <div class="input-group">
+                <i class="fas fa-comment"></i>
+                <textarea rows="6" placeholder="Write your message here..."></textarea>
+            </div>
+
+            <button type="submit" class="contact-btn">
+                <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+        </form>
+    </section>
+
+{% endblock %}

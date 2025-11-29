@@ -1,0 +1,37 @@
+{% load static %}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Store | {% block title %}
+
+    {% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}"> <!-- css for all pages -->
+    {% block extra_css %}
+
+    {% endblock %}
+</head>
+<body>
+    <header>
+        <nav style="background:#333; padding:15px; display:flex; align-items:center; justify-content:space-between;">
+        <div style="color:white; font-size:22px; font-weight:bold;">
+            <i class="fas fa-star"></i> MyWebsite
+        </div>
+        <div>
+            <a href="{% url 'home' %}" style="color:white; margin-right:20px; text-decoration:none;">Home</a>
+            <a href="{% url 'about' %}" style="color:white; margin-right:20px; text-decoration:none;">About</a>
+            <a href="{% url 'contact' %}" style="color:white; text-decoration:none;">Contact</a>
+        </div>
+        </nav> 
+    </header>
+    {% block content %}
+
+    {% endblock %}
+
+    <footer style="background:#333; color:white; text-align:center; padding:15px; margin-top:40px;">
+        <p style="margin:0;">&copy; 2025 MyWebsite. All rights reserved.</p>
+    </footer>
+</body>
+</html>

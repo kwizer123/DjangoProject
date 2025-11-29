@@ -1,0 +1,34 @@
+{% extends 'core/base.html' %}
+{% load static %}
+{% block title %}
+    Home
+{% endblock %}
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'core/css/home.css' %}">
+{% endblock %}
+{% block content %}
+    <div class="home-hero">
+        <h1>Welcome to My Website</h1>
+        <p>This is a clean and simple homepage built with HTML and inline CSS.
+           Explore the About and Contact pages to learn more.
+        </p>
+    </div>
+
+    <section class="services-section">
+        <h2>Our Services</h2>
+        <p>
+            At <strong>MyWebsite</strong>, we provide high-quality information and a smooth user experience...
+            <br><br>
+            Here are some things you can expect:
+        </p>
+
+        <ul>
+            <li><i class="fas fa-check"></i> Clean and modern design</li>
+            <li><i class="fas fa-check"></i> Easy navigation across all pages</li>
+            <li><i class="fas fa-check"></i> Fast loading and mobile-friendly structure</li>
+            <li><i class="fas fa-check"></i> Clear and helpful information</li>
+        </ul>
+    </section>
+
+
+{% endblock %}
